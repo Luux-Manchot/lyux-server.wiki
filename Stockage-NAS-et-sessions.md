@@ -36,6 +36,19 @@ Architecture de gestion des utilisateurs (`prenom.nom` via Samba-AD), stockage N
 
 ---
 
+## 1bis. 📁 Quotas & partages pédagogiques
+
+Dès l'ouverture de session, les dossiers réseau sont montés de façon transparente par le module PAM **`pam_mount`** :
+
+| Dossier | Contenu | Quota / droits |
+|---|---|---|
+| `~/Espace_Personnel` | Dossier personnel privé, identique sur tous les postes | **5 Go** élèves · **20 Go** profs |
+| `~/Partages_Classes/<Classe>/Distribution/` | Sujets de TP distribués par le prof | **Lecture** élèves · **Écriture** prof |
+| `~/Partages_Classes/<Classe>/Depot_Devoirs/` | Boîte de dépôt des devoirs | ACL POSIX + **sticky bit `1773`** : un élève dépose son devoir sans voir ni modifier celui des autres |
+| `~/Partages_Classes/<Classe>/Cours/` | Cours partagés | Montage SMB3 direct (pas de copie locale) |
+
+---
+
 ## 2. 🔄 Synchronisation différentielle (connexion / déconnexion)
 
 1. **Vérification serveur** — `POST /api/v1/sessions/login-check` :

@@ -13,19 +13,22 @@ Bienvenue sur le wiki de **`lyux-server`** — l'**API**, l'**annuaire**, le **s
 
 | Page wiki | Source principale |
 |---|---|
-| Stockage NAS & sessions | `os-builder/docs/GUIDE_STOCKAGE_NAS_ET_SESSIONS.md` *(migré ici)* |
+| Architecture & philosophie | `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` §1 *(migré ici)* |
+| Services web & accès directs | `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` §2 + §9 *(migré ici, identifiants retirés)* |
+| Salles pilotes & profils | `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` §4 *(migré ici)* |
+| Stockage NAS & sessions | `os-builder/docs/GUIDE_STOCKAGE_NAS_ET_SESSIONS.md` + `GUIDE_UTILISATEUR_COMPLET.md` §8 *(migrés ici)* |
 | Schéma du manifeste de profil | `os-builder/docs/SCHEMA_MANIFESTE_PROFIL.md` *(migré ici)* |
 | Dépôts applicatifs signés | `os-builder/docs/DEPOTS_APPLICATIFS_ETAPE_4.md` *(migré ici)* |
-| Guide utilisateur poste (partie serveur) | Extrait de `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` *(à scinder)* |
+| Guide utilisateur poste (partie poste) | [`lyux-desktop` wiki](https://github.com/Luux-Manchot/lyux-desktop/wiki/Guide-utilisateur-poste) |
 
 ---
 
 ## 🔀 Docs restant à scinder
 
-| Document | Cible |
+| Document | État |
 |---|---|
-| `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (parties serveur : Cockpit, LAM, GLPI, Traefik, Kuma, Docker) | 🧰 ce wiki |
-| `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` (parties poste) | [`lyux-desktop` wiki](https://github.com/Luux-Manchot/lyux-desktop/wiki) |
+| `.github/docs/GUIDE_UTILISATEUR_COMPLET.md` | ✅ **scindé** — parties serveur ici, parties poste sur [`lyux-desktop`](https://github.com/Luux-Manchot/lyux-desktop/wiki), §6 (environnement de test local) **non migré** (hors périmètre wiki), comptes de test **non reproduits** |
+| `.github/docs/PROJECT.md`, `TEST_INFRA.md` | 🗃️ lus par les tests — restent dans le repo |
 
 ---
 

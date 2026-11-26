@@ -2,6 +2,11 @@
 
 - 🏠 [Accueil](Home)
 
+**🏛️ Le système**
+- [Architecture & philosophie](Architecture-et-philosophie)
+- [Services web & accès directs](Services-web-et-acces)
+- [Salles pilotes & profils](Salles-pilotes-et-profils)
+
 **💾 Données & sessions**
 - [Stockage NAS & sessions](Stockage-NAS-et-sessions)
 
